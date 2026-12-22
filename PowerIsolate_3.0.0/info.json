@@ -1,0 +1,13 @@
+{
+  "name": "PowerIsolate",
+  "version": "3.0.0",
+  "factorio_version": "2.1",
+  "title": "Power Isolate",
+  "author": "thelordodin",
+  "contact": "thelordodin@gmail.com",
+  "homepage": "",
+  "description": "Separate neighbouring power grids without dismantling poles. Select an area to cut copper wires crossing its boundary. Alt-select to disconnect circuit wires from the selected poles. Hover over a pole and press L to lock its network while building; press L again to unlock.",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}
