@@ -1,0 +1,11 @@
+{
+  "name": "DeleteBiters",
+  "version": "2.1.0",
+  "title": "DeleteBiters",
+  "author": "TheLordOdin",
+  "dependencies": [
+    "base >= 2.1.0"
+  ],
+  "description": "Remove enemy units on all surfaces every five game seconds. Cleanup is on by default. To toggle it, open Settings > Mod settings > Map > DeleteBiters and change Enabled. Nests and worms remain. Switching cleanup off will not restore removed units.",
+  "factorio_version": "2.1"
+}
