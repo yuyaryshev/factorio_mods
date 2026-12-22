@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2026-12-22
+  Changes:
+    - First Mod Portal release for Factorio 2.1.
+    - Combine Weapons Fix and Sane Ammo in one mod with nine independent startup options.
+    - Choose tank and grenade changes separately from ammunition batches and military science costs.

@@ -1,0 +1,14 @@
+{
+  "name": "lo_weapons_fix",
+  "version": "2.1.0",
+  "title": "Weapons Fix (Sane Ammo)",
+  "author": "LordOdin",
+  "description": "Choose tank and grenade stats separately from Sane Ammo recipes in Startup settings. Trade metal for coal and explosives, craft ammunition in batches and adjust military science. Nine independent options, all enabled by default.",
+  "dependencies": [
+    "base >= 2.1.0",
+    "? Krastorio2",
+    "? space-exploration",
+    "! sane_ammo"
+  ],
+  "factorio_version": "2.1"
+}
