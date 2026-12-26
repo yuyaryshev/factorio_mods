@@ -1,0 +1,13 @@
+{
+  "name": "DumpEntitiesPlanner",
+  "version": "2.1.1",
+  "factorio_version": "2.1",
+  "title": "Dump Entities Planner",
+  "author": "thelordodin",
+  "contact": "thelordodin@gmail.com",
+  "homepage": "",
+  "description": "Select an area with the Dump Entities Planner shortcut to export a Lua table of your force's entities. Each entry includes the prototype name, position and direction. The next selection replaces script-output/dump_entities.lua.",
+  "dependencies": [
+    "base >= 2.1.0"
+  ]
+}
