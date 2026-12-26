@@ -1,0 +1,13 @@
+{
+  "name": "EasyLTN",
+  "version": "2.1.0",
+  "title": "Logistic Trains Network (LTN) - Easy Version",
+  "author": "thelordodin",
+  "homepage": "https://github.com/yuyaryshev/factorio_mods/tree/master/EasyLTN_2.1.0",
+  "dependencies": [
+    "base >= 2.1.0",
+    "? LogisticTrainNetwork"
+  ],
+  "description": "Automate train stops for schedules containing a station named Depo. Map settings control cargo filters, low-fuel trips to Refuel, inserter cleanup and handling of leftover cargo. Use the exact stop names Depo, Refuel and Cleaner for the features you enable.",
+  "factorio_version": "2.1"
+}

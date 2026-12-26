@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 2.1.0
+Date: 2026-12-26
+  Changes:
+    - First Mod Portal release for Factorio 2.1.
+    - Handle leftover fluids even in trains without cargo wagons.
+    - Configure cargo filters, refuelling, inserter cleanup and leftover cargo handling independently.
